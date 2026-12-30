@@ -1,0 +1,29 @@
+Third-party components / 第三方元件
+====================================
+
+1. PocketLucho — Star Wars Racer Recompilation (Dreamcast recomp engine)
+   https://github.com/PocketLucho/Star-Wars-Racer---Recompilation
+   Version used: commit 0695ba49
+   License: GNU General Public License v2 (see LICENSE)
+
+2. Flycast — Dreamcast emulator (hardware layer, UI, DCNet)
+   https://github.com/flyinghead/flycast
+   Version used: commit 7adbf3ca (pinned by upstream dreamcast/setup.sh)
+   License: GNU General Public License v2 (see LICENSE)
+   Flycast bundles additional third-party libraries; see the Flycast
+   repository for their individual licenses.
+
+3. llvm-mingw (builder compiler, downloaded at build time, not bundled)
+   https://github.com/mstorsjo/llvm-mingw
+   Version used: 20251104 (llvm-mingw-20251104-ucrt-x86_64)
+   License: see that project (LLVM/Clang under Apache 2.0 with
+   LLVM exceptions; mingw-w64 runtime components under their licenses)
+
+4. libwinpthread-1.dll (bundled in the Windows package)
+   Part of mingw-w64 winpthreads.
+   License: MIT-style (see mingw-w64 project)
+
+The game Propeller Arena is (c) SEGA. This project contains no game
+disc image, BIOS, or derived game code. The accelerated module
+(swrdc_game.dll) is generated locally by the user from their own
+disc image and must not be redistributed.

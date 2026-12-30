@@ -1,0 +1,22 @@
+# Game data — never commit
+*.chd
+*.gdi
+*.cdi
+*.bin
+dreamcast/*
+!dreamcast/PUT_CHD_HERE.txt
+
+# Generated from the user's disc image — never redistribute
+swrdc_game.dll
+swr_game.dll
+builder/gen/
+builder/obj/
+builder/work/
+builder/tools/
+*.zip
+
+# Runtime state
+emu.cfg.bak
+*.sav
+vmu*.bin
+savestates/
